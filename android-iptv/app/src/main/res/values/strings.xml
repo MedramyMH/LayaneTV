@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IPTV Player</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Playlist -->
+    <string name="playlist_add">Add Playlist</string>
+    <string name="playlist_edit">Edit Playlist</string>
+    <string name="playlist_delete">Delete Playlist</string>
+    <string name="playlist_sync">Sync Playlist</string>
+    <string name="playlist_name">Playlist Name</string>
+    <string name="playlist_url">M3U URL</string>
+    <string name="playlist_empty">No playlists yet</string>
+    <string name="playlist_empty_hint">Add an M3U playlist to get started</string>
+    
+    <!-- Channels -->
+    <string name="channels_search">Search channels</string>
+    <string name="channels_filter">Filter by group</string>
+    <string name="channels_empty">No channels found</string>
+    <string name="channels_count">%d channels</string>
+    
+    <!-- Player -->
+    <string name="player_buffering">Buffering…</string>
+    <string name="player_reconnecting">Reconnecting…</string>
+    <string name="player_error">Stream Unavailable</string>
+    <string name="player_retry">Try Again</string>
+    <string name="player_trying_backup">Trying Alternative Stream</string>
+    
+    <!-- EPG -->
+    <string name="epg_now">Now</string>
+    <string name="epg_next">Next</string>
+    <string name="epg_no_info">No program info available</string>
+    <string name="epg_sync">Sync TV Guide</string>
+    <string name="epg_last_sync">Last synced: %s</string>
+    
+    <!-- Settings -->
+    <string name="settings_playback">Playback</string>
+    <string name="settings_low_bandwidth">Low Bandwidth Mode</string>
+    <string name="settings_low_bandwidth_desc">Start at lower resolution, limit buffer</string>
+    <string name="settings_buffer_size">Buffer Size</string>
+    <string name="settings_quality">Video Quality</string>
+    <string name="settings_epg">EPG (TV Guide)</string>
+    <string name="settings_auto_refresh">Auto-Refresh EPG</string>
+    <string name="settings_gzip">Use GZIP Compression</string>
+    <string name="settings_gzip_desc">Reduce download size by ~90%%</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_license">License</string>
+    
+    <!-- Errors -->
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_playlist_invalid">Invalid playlist format</string>
+    <string name="error_stream_unavailable">Stream is currently unavailable</string>
+    <string name="error_unknown">An unexpected error occurred</string>
+    
+    <!-- Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_back">Back</string>
+</resources>
